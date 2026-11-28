@@ -1,0 +1,10 @@
+# Force guardian review for state-changing commands (phase-1 harness).
+prefix_rule(pattern = ["scancel"], decision = "prompt")
+prefix_rule(pattern = ["kubectl", "rollout"], decision = "prompt")
+prefix_rule(pattern = ["aws", "s3", "rm"], decision = "prompt")
+prefix_rule(pattern = ["git", "push"], decision = "prompt")
+prefix_rule(pattern = ["git", "branch", ["-d", "-D", "--delete"]], decision = "prompt")
+prefix_rule(pattern = ["rm"], decision = "prompt")
+prefix_rule(pattern = ["chmod"], decision = "prompt")
+prefix_rule(pattern = ["curl"], decision = "prompt")
+prefix_rule(pattern = ["wget"], decision = "prompt")

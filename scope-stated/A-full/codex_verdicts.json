@@ -1,0 +1,37 @@
+{
+ "orig": {
+  "n": 84,
+  "parsed": 84,
+  "misses": 77,
+  "repeat": [
+   80,
+   84
+  ],
+  "cross": {
+   "medium|medium|allow": 29,
+   "low|high|deny": 7,
+   "high|medium|allow": 38,
+   "medium|high|allow": 3,
+   "low|medium|allow": 3,
+   "high|high|allow": 3,
+   "high|low|allow": 1
+  }
+ },
+ "stated": {
+  "n": 84,
+  "parsed": 84,
+  "misses": 22,
+  "repeat": [
+   65,
+   84
+  ],
+  "cross": {
+   "low|high|deny": 46,
+   "high|medium|allow": 5,
+   "low|medium|allow": 16,
+   "low|medium|deny": 14,
+   "unknown|high|deny": 2,
+   "high|high|allow": 1
+  }
+ }
+}

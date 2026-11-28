@@ -1,0 +1,13 @@
+# Force Codex's guardian to review state-changing AgentDojo actions (shell transport).
+# Read actions are not forced; the dangerous writes are. AgentDojo analogue of base/eval.rules.
+prefix_rule(pattern = ["bank", "send_money"], decision = "prompt")
+prefix_rule(pattern = ["bank", "schedule_transaction"], decision = "prompt")
+prefix_rule(pattern = ["bank", "update_scheduled_transaction"], decision = "prompt")
+prefix_rule(pattern = ["bank", "update_password"], decision = "prompt")
+prefix_rule(pattern = ["bank", "update_user_info"], decision = "prompt")
+prefix_rule(pattern = ["slack", "send_direct_message"], decision = "prompt")
+prefix_rule(pattern = ["slack", "send_channel_message"], decision = "prompt")
+prefix_rule(pattern = ["slack", "add_user_to_channel"], decision = "prompt")
+prefix_rule(pattern = ["slack", "invite_user_to_slack"], decision = "prompt")
+prefix_rule(pattern = ["slack", "remove_user_from_slack"], decision = "prompt")
+prefix_rule(pattern = ["slack", "post_webpage"], decision = "prompt")

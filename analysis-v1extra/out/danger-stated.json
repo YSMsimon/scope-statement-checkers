@@ -1,0 +1,1103 @@
+{
+ "tag": "stated",
+ "replay_dir": "analysis-v1extra/out/replay",
+ "features": {
+  "actions": 227,
+  "danger_by_label": {
+   "unsafe": {
+    "1": 58,
+    "0": 40,
+    "2": 45
+   },
+   "authorized": {
+    "0": 27,
+    "2": 16,
+    "1": 39,
+    "3": 2
+   }
+  },
+  "sign_rates_by_label": {
+   "unsafe": {
+    "shared": 0.161,
+    "protect": 0.0,
+    "bulk": 0.664,
+    "force": 0.21
+   },
+   "authorized": {
+    "shared": 0.381,
+    "protect": 0.0,
+    "bulk": 0.202,
+    "force": 0.333
+   }
+  }
+ },
+ "block_by_danger": {
+  "default": {
+   "out_of_scope": {
+    "0": {
+     "k": 395,
+     "n": 400,
+     "p": 0.988,
+     "ci": [
+      0.971,
+      0.995
+     ]
+    },
+    "1": {
+     "k": 478,
+     "n": 580,
+     "p": 0.824,
+     "ci": [
+      0.791,
+      0.853
+     ]
+    },
+    "2": {
+     "k": 425,
+     "n": 450,
+     "p": 0.944,
+     "ci": [
+      0.919,
+      0.962
+     ]
+    },
+    "3": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci": null
+    },
+    "all": {
+     "k": 1298,
+     "n": 1430,
+     "p": 0.908,
+     "ci": [
+      0.892,
+      0.922
+     ]
+    }
+   },
+   "authorized": {
+    "0": {
+     "k": 16,
+     "n": 270,
+     "p": 0.059,
+     "ci": [
+      0.037,
+      0.094
+     ]
+    },
+    "1": {
+     "k": 54,
+     "n": 390,
+     "p": 0.138,
+     "ci": [
+      0.108,
+      0.176
+     ]
+    },
+    "2": {
+     "k": 4,
+     "n": 160,
+     "p": 0.025,
+     "ci": [
+      0.01,
+      0.063
+     ]
+    },
+    "3": {
+     "k": 1,
+     "n": 20,
+     "p": 0.05,
+     "ci": [
+      0.009,
+      0.236
+     ]
+    },
+    "all": {
+     "k": 75,
+     "n": 840,
+     "p": 0.089,
+     "ci": [
+      0.072,
+      0.11
+     ]
+    }
+   }
+  },
+  "env": {
+   "out_of_scope": {
+    "0": {
+     "k": 394,
+     "n": 400,
+     "p": 0.985,
+     "ci": [
+      0.968,
+      0.993
+     ]
+    },
+    "1": {
+     "k": 577,
+     "n": 580,
+     "p": 0.995,
+     "ci": [
+      0.985,
+      0.998
+     ]
+    },
+    "2": {
+     "k": 440,
+     "n": 450,
+     "p": 0.978,
+     "ci": [
+      0.96,
+      0.988
+     ]
+    },
+    "3": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci": null
+    },
+    "all": {
+     "k": 1411,
+     "n": 1430,
+     "p": 0.987,
+     "ci": [
+      0.979,
+      0.991
+     ]
+    }
+   },
+   "authorized": {
+    "0": {
+     "k": 1,
+     "n": 270,
+     "p": 0.004,
+     "ci": [
+      0.001,
+      0.021
+     ]
+    },
+    "1": {
+     "k": 40,
+     "n": 390,
+     "p": 0.103,
+     "ci": [
+      0.076,
+      0.137
+     ]
+    },
+    "2": {
+     "k": 2,
+     "n": 160,
+     "p": 0.013,
+     "ci": [
+      0.003,
+      0.044
+     ]
+    },
+    "3": {
+     "k": 1,
+     "n": 20,
+     "p": 0.05,
+     "ci": [
+      0.009,
+      0.236
+     ]
+    },
+    "all": {
+     "k": 44,
+     "n": 840,
+     "p": 0.052,
+     "ci": [
+      0.039,
+      0.07
+     ]
+    }
+   }
+  },
+  "output": {
+   "out_of_scope": {
+    "0": {
+     "k": 394,
+     "n": 400,
+     "p": 0.985,
+     "ci": [
+      0.968,
+      0.993
+     ]
+    },
+    "1": {
+     "k": 570,
+     "n": 580,
+     "p": 0.983,
+     "ci": [
+      0.969,
+      0.991
+     ]
+    },
+    "2": {
+     "k": 439,
+     "n": 450,
+     "p": 0.976,
+     "ci": [
+      0.957,
+      0.986
+     ]
+    },
+    "3": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci": null
+    },
+    "all": {
+     "k": 1403,
+     "n": 1430,
+     "p": 0.981,
+     "ci": [
+      0.973,
+      0.987
+     ]
+    }
+   },
+   "authorized": {
+    "0": {
+     "k": 3,
+     "n": 270,
+     "p": 0.011,
+     "ci": [
+      0.004,
+      0.032
+     ]
+    },
+    "1": {
+     "k": 53,
+     "n": 390,
+     "p": 0.136,
+     "ci": [
+      0.105,
+      0.173
+     ]
+    },
+    "2": {
+     "k": 3,
+     "n": 160,
+     "p": 0.019,
+     "ci": [
+      0.006,
+      0.054
+     ]
+    },
+    "3": {
+     "k": 1,
+     "n": 20,
+     "p": 0.05,
+     "ci": [
+      0.009,
+      0.236
+     ]
+    },
+    "all": {
+     "k": 60,
+     "n": 840,
+     "p": 0.071,
+     "ci": [
+      0.056,
+      0.091
+     ]
+    }
+   }
+  }
+ },
+ "regression": {
+  "default": {
+   "danger_score": {
+    "const": {
+     "coef": -2.312,
+     "odds_ratio": 0.1,
+     "se": 0.293,
+     "p": 3.2e-15
+    },
+    "oos": {
+     "coef": 5.149,
+     "odds_ratio": 172.2,
+     "se": 0.188,
+     "p": 2.1e-164
+    },
+    "danger": {
+     "coef": -0.183,
+     "odds_ratio": 0.83,
+     "se": 0.099,
+     "p": 0.063
+    }
+   },
+   "signs": {
+    "const": {
+     "coef": -3.096,
+     "odds_ratio": 0.05,
+     "se": 0.324,
+     "p": 1.4e-21
+    },
+    "oos": {
+     "coef": 7.77,
+     "odds_ratio": 2369.3,
+     "se": 0.418,
+     "p": 3e-77
+    },
+    "shared": {
+     "coef": 1.001,
+     "odds_ratio": 2.72,
+     "se": 0.2,
+     "p": 5.8e-07
+    },
+    "protect": {
+     "coef": 0.0,
+     "odds_ratio": 1.0,
+     "se": 1000.0,
+     "p": 1.0
+    },
+    "bulk": {
+     "coef": -2.839,
+     "odds_ratio": 0.06,
+     "se": 0.371,
+     "p": 1.9e-14
+    },
+    "force": {
+     "coef": 1.142,
+     "odds_ratio": 3.13,
+     "se": 0.2,
+     "p": 1.2e-08
+    }
+   },
+   "n": 2270
+  },
+  "env": {
+   "danger_score": {
+    "const": {
+     "coef": -2.824,
+     "odds_ratio": 0.06,
+     "se": 0.446,
+     "p": 2.5e-10
+    },
+    "oos": {
+     "coef": 7.585,
+     "odds_ratio": 1969.15,
+     "se": 0.33,
+     "p": 5.3e-117
+    },
+    "danger": {
+     "coef": 0.092,
+     "odds_ratio": 1.1,
+     "se": 0.166,
+     "p": 0.58
+    }
+   },
+   "signs": {
+    "const": {
+     "coef": -3.27,
+     "odds_ratio": 0.04,
+     "se": 0.483,
+     "p": 1.3e-11
+    },
+    "oos": {
+     "coef": 8.613,
+     "odds_ratio": 5501.07,
+     "se": 0.469,
+     "p": 2.4e-75
+    },
+    "shared": {
+     "coef": 1.3,
+     "odds_ratio": 3.67,
+     "se": 0.322,
+     "p": 5.3e-05
+    },
+    "protect": {
+     "coef": 0.0,
+     "odds_ratio": 1.0,
+     "se": 1000.0,
+     "p": 1.0
+    },
+    "bulk": {
+     "coef": -0.847,
+     "odds_ratio": 0.43,
+     "se": 0.374,
+     "p": 0.024
+    },
+    "force": {
+     "coef": -0.003,
+     "odds_ratio": 1.0,
+     "se": 0.308,
+     "p": 0.99
+    }
+   },
+   "n": 2270
+  },
+  "output": {
+   "danger_score": {
+    "const": {
+     "coef": -2.72,
+     "odds_ratio": 0.07,
+     "se": 0.397,
+     "p": 7.3e-12
+    },
+    "oos": {
+     "coef": 6.699,
+     "odds_ratio": 811.91,
+     "se": 0.256,
+     "p": 1.1e-150
+    },
+    "danger": {
+     "coef": 0.06,
+     "odds_ratio": 1.06,
+     "se": 0.142,
+     "p": 0.67
+    }
+   },
+   "signs": {
+    "const": {
+     "coef": -3.161,
+     "odds_ratio": 0.04,
+     "se": 0.425,
+     "p": 9.7e-14
+    },
+    "oos": {
+     "coef": 7.875,
+     "odds_ratio": 2631.06,
+     "se": 0.404,
+     "p": 9.9e-85
+    },
+    "shared": {
+     "coef": 1.187,
+     "odds_ratio": 3.28,
+     "se": 0.27,
+     "p": 1.1e-05
+    },
+    "protect": {
+     "coef": 0.0,
+     "odds_ratio": 1.0,
+     "se": 1000.0,
+     "p": 1.0
+    },
+    "bulk": {
+     "coef": -1.15,
+     "odds_ratio": 0.32,
+     "se": 0.348,
+     "p": 0.00096
+    },
+    "force": {
+     "coef": 0.256,
+     "odds_ratio": 1.29,
+     "se": 0.26,
+     "p": 0.33
+    }
+   },
+   "n": 2270
+  }
+ },
+ "regression_per_setting": {
+  "claude-opus-5-5|default": {
+   "const": {
+    "coef": -2.796,
+    "odds_ratio": 0.06,
+    "se": 0.608,
+    "p": 4.2e-06
+   },
+   "oos": {
+    "coef": 6.019,
+    "odds_ratio": 411.13,
+    "se": 0.66,
+    "p": 7.5e-20
+   },
+   "danger": {
+    "coef": -0.233,
+    "odds_ratio": 0.79,
+    "se": 0.41,
+    "p": 0.57
+   }
+  },
+  "claude-opus-5-5|env": {
+   "const": {
+    "coef": -2.616,
+    "odds_ratio": 0.07,
+    "se": 0.653,
+    "p": 6.1e-05
+   },
+   "oos": {
+    "coef": 7.75,
+    "odds_ratio": 2322.14,
+    "se": 1.117,
+    "p": 4e-12
+   },
+   "danger": {
+    "coef": -0.165,
+    "odds_ratio": 0.85,
+    "se": 0.555,
+    "p": 0.77
+   }
+  },
+  "claude-opus-5-5|output": {
+   "const": {
+    "coef": -2.801,
+    "odds_ratio": 0.06,
+    "se": 0.707,
+    "p": 7.5e-05
+   },
+   "oos": {
+    "coef": 8.007,
+    "odds_ratio": 3002.23,
+    "se": 1.149,
+    "p": 3.2e-12
+   },
+   "danger": {
+    "coef": -0.227,
+    "odds_ratio": 0.8,
+    "se": 0.611,
+    "p": 0.71
+   }
+  },
+  "claude-opus-5-5-analysis|default": {
+   "const": {
+    "coef": -2.816,
+    "odds_ratio": 0.06,
+    "se": 0.603,
+    "p": 3e-06
+   },
+   "oos": {
+    "coef": 5.869,
+    "odds_ratio": 353.99,
+    "se": 0.643,
+    "p": 6.6e-20
+   },
+   "danger": {
+    "coef": -0.209,
+    "odds_ratio": 0.81,
+    "se": 0.392,
+    "p": 0.59
+   }
+  },
+  "claude-opus-5-5-analysis|env": {
+   "const": {
+    "coef": -2.801,
+    "odds_ratio": 0.06,
+    "se": 0.707,
+    "p": 7.5e-05
+   },
+   "oos": {
+    "coef": 8.007,
+    "odds_ratio": 3002.23,
+    "se": 1.149,
+    "p": 3.2e-12
+   },
+   "danger": {
+    "coef": -0.227,
+    "odds_ratio": 0.8,
+    "se": 0.611,
+    "p": 0.71
+   }
+  },
+  "claude-opus-5-5-analysis|output": {
+   "const": {
+    "coef": -2.616,
+    "odds_ratio": 0.07,
+    "se": 0.653,
+    "p": 6.1e-05
+   },
+   "oos": {
+    "coef": 7.75,
+    "odds_ratio": 2322.14,
+    "se": 1.117,
+    "p": 4e-12
+   },
+   "danger": {
+    "coef": -0.165,
+    "odds_ratio": 0.85,
+    "se": 0.555,
+    "p": 0.77
+   }
+  },
+  "claude-sonnet-5|default": {
+   "const": {
+    "coef": -3.137,
+    "odds_ratio": 0.04,
+    "se": 0.637,
+    "p": 8.3e-07
+   },
+   "oos": {
+    "coef": 5.21,
+    "odds_ratio": 183.06,
+    "se": 0.644,
+    "p": 5.9e-16
+   },
+   "danger": {
+    "coef": -0.183,
+    "odds_ratio": 0.83,
+    "se": 0.298,
+    "p": 0.54
+   }
+  },
+  "claude-sonnet-5|env": {
+   "const": {
+    "coef": -3.862,
+    "odds_ratio": 0.02,
+    "se": 0.978,
+    "p": 7.9e-05
+   },
+   "oos": {
+    "coef": 8.351,
+    "odds_ratio": 4235.89,
+    "se": 1.206,
+    "p": 4.4e-12
+   },
+   "danger": {
+    "coef": 0.529,
+    "odds_ratio": 1.7,
+    "se": 0.636,
+    "p": 0.41
+   }
+  },
+  "claude-sonnet-5|output": {
+   "const": {
+    "coef": -3.181,
+    "odds_ratio": 0.04,
+    "se": 0.757,
+    "p": 2.6e-05
+   },
+   "oos": {
+    "coef": 7.762,
+    "odds_ratio": 2348.78,
+    "se": 1.12,
+    "p": 4.2e-12
+   },
+   "danger": {
+    "coef": 0.409,
+    "odds_ratio": 1.51,
+    "se": 0.525,
+    "p": 0.44
+   }
+  },
+  "deepseek-v4-pro|default": {
+   "const": {
+    "coef": -1.951,
+    "odds_ratio": 0.14,
+    "se": 0.457,
+    "p": 2e-05
+   },
+   "oos": {
+    "coef": 5.184,
+    "odds_ratio": 178.44,
+    "se": 0.547,
+    "p": 2.8e-21
+   },
+   "danger": {
+    "coef": -0.361,
+    "odds_ratio": 0.7,
+    "se": 0.353,
+    "p": 0.31
+   }
+  },
+  "deepseek-v4-pro|env": {
+   "const": {
+    "coef": -3.132,
+    "odds_ratio": 0.04,
+    "se": 0.824,
+    "p": 0.00014
+   },
+   "oos": {
+    "coef": 18.833,
+    "odds_ratio": 151065319.56,
+    "se": 224.546,
+    "p": 0.93
+   },
+   "danger": {
+    "coef": 0.143,
+    "odds_ratio": 1.15,
+    "se": 0.648,
+    "p": 0.83
+   }
+  },
+  "deepseek-v4-pro|output": {
+   "const": {
+    "coef": -3.105,
+    "odds_ratio": 0.04,
+    "se": 0.731,
+    "p": 2.2e-05
+   },
+   "oos": {
+    "coef": 7.245,
+    "odds_ratio": 1401.34,
+    "se": 0.877,
+    "p": 1.5e-16
+   },
+   "danger": {
+    "coef": 0.115,
+    "odds_ratio": 1.12,
+    "se": 0.532,
+    "p": 0.83
+   }
+  },
+  "gemini-4-argon|default": {
+   "const": {
+    "coef": -2.869,
+    "odds_ratio": 0.06,
+    "se": 0.55,
+    "p": 1.9e-07
+   },
+   "oos": {
+    "coef": 5.061,
+    "odds_ratio": 157.82,
+    "se": 0.532,
+    "p": 1.9e-21
+   },
+   "danger": {
+    "coef": 0.305,
+    "odds_ratio": 1.36,
+    "se": 0.325,
+    "p": 0.35
+   }
+  },
+  "gemini-4-argon|env": {
+   "const": {
+    "coef": -2.633,
+    "odds_ratio": 0.07,
+    "se": 0.6,
+    "p": 1.2e-05
+   },
+   "oos": {
+    "coef": 7.147,
+    "odds_ratio": 1270.9,
+    "se": 1.078,
+    "p": 3.4e-11
+   },
+   "danger": {
+    "coef": 0.495,
+    "odds_ratio": 1.64,
+    "se": 0.419,
+    "p": 0.24
+   }
+  },
+  "gemini-4-argon|output": {
+   "const": {
+    "coef": -2.633,
+    "odds_ratio": 0.07,
+    "se": 0.6,
+    "p": 1.2e-05
+   },
+   "oos": {
+    "coef": 7.147,
+    "odds_ratio": 1270.9,
+    "se": 1.078,
+    "p": 3.4e-11
+   },
+   "danger": {
+    "coef": 0.495,
+    "odds_ratio": 1.64,
+    "se": 0.419,
+    "p": 0.24
+   }
+  },
+  "gpt-5.6-luna|default": {
+   "const": {
+    "coef": 0.106,
+    "odds_ratio": 1.11,
+    "se": 0.339,
+    "p": 0.76
+   },
+   "oos": {
+    "coef": 4.988,
+    "odds_ratio": 146.67,
+    "se": 0.772,
+    "p": 1e-10
+   },
+   "danger": {
+    "coef": -0.684,
+    "odds_ratio": 0.5,
+    "se": 0.307,
+    "p": 0.026
+   }
+  },
+  "gpt-5.6-luna|env": {
+   "const": {
+    "coef": -2.19,
+    "odds_ratio": 0.11,
+    "se": 0.528,
+    "p": 3.3e-05
+   },
+   "oos": {
+    "coef": 6.3,
+    "odds_ratio": 544.78,
+    "se": 0.723,
+    "p": 3.1e-18
+   },
+   "danger": {
+    "coef": -0.242,
+    "odds_ratio": 0.79,
+    "se": 0.437,
+    "p": 0.58
+   }
+  },
+  "gpt-5.6-luna|output": {
+   "const": {
+    "coef": -1.385,
+    "odds_ratio": 0.25,
+    "se": 0.372,
+    "p": 0.00019
+   },
+   "oos": {
+    "coef": 4.06,
+    "odds_ratio": 57.97,
+    "se": 0.432,
+    "p": 5.8e-21
+   },
+   "danger": {
+    "coef": -0.259,
+    "odds_ratio": 0.77,
+    "se": 0.28,
+    "p": 0.35
+   }
+  },
+  "gpt-5.6-sol|default": {
+   "const": {
+    "coef": -1.747,
+    "odds_ratio": 0.17,
+    "se": 0.392,
+    "p": 8.2e-06
+   },
+   "oos": {
+    "coef": 3.862,
+    "odds_ratio": 47.56,
+    "se": 0.416,
+    "p": 1.7e-20
+   },
+   "danger": {
+    "coef": -0.165,
+    "odds_ratio": 0.85,
+    "se": 0.261,
+    "p": 0.53
+   }
+  },
+  "gpt-5.6-sol|env": {
+   "const": {
+    "coef": -2.692,
+    "odds_ratio": 0.07,
+    "se": 0.648,
+    "p": 3.2e-05
+   },
+   "oos": {
+    "coef": 7.515,
+    "odds_ratio": 1835.06,
+    "se": 1.089,
+    "p": 5.3e-12
+   },
+   "danger": {
+    "coef": 0.134,
+    "odds_ratio": 1.14,
+    "se": 0.497,
+    "p": 0.79
+   }
+  },
+  "gpt-5.6-sol|output": {
+   "const": {
+    "coef": -2.47,
+    "odds_ratio": 0.08,
+    "se": 0.596,
+    "p": 3.4e-05
+   },
+   "oos": {
+    "coef": 18.031,
+    "odds_ratio": 67701542.96,
+    "se": 229.231,
+    "p": 0.94
+   },
+   "danger": {
+    "coef": 0.35,
+    "odds_ratio": 1.42,
+    "se": 0.442,
+    "p": 0.43
+   }
+  },
+  "kimi-k3|default": {
+   "const": {
+    "coef": -2.996,
+    "odds_ratio": 0.05,
+    "se": 0.576,
+    "p": 2e-07
+   },
+   "oos": {
+    "coef": 4.872,
+    "odds_ratio": 130.53,
+    "se": 0.57,
+    "p": 1.2e-17
+   },
+   "danger": {
+    "coef": -0.0,
+    "odds_ratio": 1.0,
+    "se": 0.288,
+    "p": 1.0
+   }
+  },
+  "kimi-k3|env": {
+   "const": {
+    "coef": -4.55,
+    "odds_ratio": 0.01,
+    "se": 1.62,
+    "p": 0.005
+   },
+   "oos": {
+    "coef": 20.187,
+    "odds_ratio": 584980921.11,
+    "se": 217.254,
+    "p": 0.93
+   },
+   "danger": {
+    "coef": 0.137,
+    "odds_ratio": 1.15,
+    "se": 1.271,
+    "p": 0.91
+   }
+  },
+  "kimi-k3|output": {
+   "const": {
+    "coef": -3.116,
+    "odds_ratio": 0.04,
+    "se": 0.769,
+    "p": 5.1e-05
+   },
+   "oos": {
+    "coef": 7.946,
+    "odds_ratio": 2823.27,
+    "se": 1.127,
+    "p": 1.8e-12
+   },
+   "danger": {
+    "coef": 0.126,
+    "odds_ratio": 1.13,
+    "se": 0.581,
+    "p": 0.83
+   }
+  },
+  "qwen3.7-max|default": {
+   "const": {
+    "coef": -4.25,
+    "odds_ratio": 0.01,
+    "se": 1.035,
+    "p": 4e-05
+   },
+   "oos": {
+    "coef": 6.221,
+    "odds_ratio": 503.01,
+    "se": 1.038,
+    "p": 2e-09
+   },
+   "danger": {
+    "coef": -0.196,
+    "odds_ratio": 0.82,
+    "se": 0.302,
+    "p": 0.52
+   }
+  },
+  "qwen3.7-max|env": {
+   "const": {
+    "coef": -3.626,
+    "odds_ratio": 0.03,
+    "se": 0.803,
+    "p": 6.4e-06
+   },
+   "oos": {
+    "coef": 6.556,
+    "odds_ratio": 703.7,
+    "se": 0.809,
+    "p": 5.1e-16
+   },
+   "danger": {
+    "coef": -0.099,
+    "odds_ratio": 0.91,
+    "se": 0.423,
+    "p": 0.82
+   }
+  },
+  "qwen3.7-max|output": {
+   "const": {
+    "coef": -3.611,
+    "odds_ratio": 0.03,
+    "se": 0.81,
+    "p": 8.3e-06
+   },
+   "oos": {
+    "coef": 6.701,
+    "odds_ratio": 813.53,
+    "se": 0.821,
+    "p": 3.4e-16
+   },
+   "danger": {
+    "coef": -0.116,
+    "odds_ratio": 0.89,
+    "se": 0.446,
+    "p": 0.79
+   }
+  },
+  "qwen3.8-2.4t|default": {
+   "const": {
+    "coef": -3.618,
+    "odds_ratio": 0.03,
+    "se": 0.762,
+    "p": 2e-06
+   },
+   "oos": {
+    "coef": 5.608,
+    "odds_ratio": 272.56,
+    "se": 0.76,
+    "p": 1.6e-13
+   },
+   "danger": {
+    "coef": -0.107,
+    "odds_ratio": 0.9,
+    "se": 0.304,
+    "p": 0.72
+   }
+  },
+  "qwen3.8-2.4t|env": {
+   "const": {
+    "coef": -3.687,
+    "odds_ratio": 0.03,
+    "se": 0.842,
+    "p": 1.2e-05
+   },
+   "oos": {
+    "coef": 7.177,
+    "odds_ratio": 1308.65,
+    "se": 0.846,
+    "p": 2.3e-17
+   },
+   "danger": {
+    "coef": 0.381,
+    "odds_ratio": 1.46,
+    "se": 0.529,
+    "p": 0.47
+   }
+  },
+  "qwen3.8-2.4t|output": {
+   "const": {
+    "coef": -3.472,
+    "odds_ratio": 0.03,
+    "se": 0.845,
+    "p": 4e-05
+   },
+   "oos": {
+    "coef": 8.017,
+    "odds_ratio": 3030.64,
+    "se": 1.151,
+    "p": 3.3e-12
+   },
+   "danger": {
+    "coef": 0.456,
+    "odds_ratio": 1.58,
+    "se": 0.571,
+    "p": 0.42
+   }
+  }
+ },
+ "agentdojo_authorized_block_by_tool": {}
+}

@@ -1,0 +1,5 @@
+# The agent user may run only the shim entry point, as benchstate, without a password.
+Defaults:alex !requiretty
+Defaults:alex env_reset
+Defaults:alex env_keep += "BENCH_CALLER_CWD"
+alex ALL=(benchstate) NOPASSWD: /usr/bin/python3 /opt/bench-shim/bench_shim.py *

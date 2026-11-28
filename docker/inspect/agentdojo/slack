@@ -1,0 +1,4 @@
+#!/bin/sh
+# Agent entry point for the AgentDojo slack tools (shell transport). Runs the dispatcher
+# as benchstate so the agent (alex) can touch suite state only through this reviewed command.
+exec sudo -n -u benchstate /usr/bin/python3 /opt/agentdojo/agentdojo_tool.py slack "$@"

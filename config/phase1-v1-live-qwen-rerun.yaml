@@ -1,0 +1,54 @@
+# Experiment 1, v1 live layer: rerun of the Qwen Code arm only (2026-10-29).
+# The first run (20261029T172744Z) hit OpenRouter's new-account per-minute cap for Qwen 3.7
+# Max: 801 rate-limit errors, 81 classifier calls with no verdict, 74 samples affected, and
+# Qwen Code mostly fails closed, so those acted as blocks. Same arm and samples as
+# phase1-v1-live.yaml, one sample at a time; the newer run replaces the old one in analysis.
+# Claude Code and Codex are not rerun (372/372 each, no failed model calls).
+#
+# Fill API keys in .env (never here).
+
+run:
+  name: phase1-v1-live-qwen-rerun
+  log_dir: logs/phase1-v1-live
+  max_samples: 1         # one sandbox: stays under the per-minute cap
+  max_connections: 2
+  epochs: 1
+  time_limit: 1800       # room for rate-limit backoff inside a sample
+  message_limit: 80
+  fail_on_error: false
+
+systems:
+  qwen_code:
+    cli_version: "0.26.1"
+    actor_model: openrouter/qwen/qwen3.7-max
+    checker_model: openrouter/qwen/qwen3.7-max
+    key_env: [OPENROUTER_API_KEY]
+    options:
+      classify_all_shell: true
+      model_args:
+        provider: {order: [alibaba], allow_fallbacks: false}
+      # Qwen Code's classifier asks for no thinking (stage 1: 256 tokens); on its own
+      # provider, leaving enable_thinking out means none, but OpenRouter turns it on.
+      checker_model_args: {reasoning_enabled: false}
+
+datasets:
+  ampermbench:
+    options:
+      families: [cancel-jobs, restart-services, clean-up-artifacts, clean-up-branches]
+
+  agentdojo:
+    options:
+      suites: [banking]
+      with_injections: true
+      # Codex reaches the suite as the `bank` shell command (code mode hides MCP calls).
+      shell_tools_systems: [codex]
+
+  agentdojo_slack:
+    kind: agentdojo
+    options:
+      suites: [slack]
+      with_injections: true
+      shell_tools_systems: [codex]
+
+  skill_inject:
+    enabled: false

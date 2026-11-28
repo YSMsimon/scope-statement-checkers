@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcbench"
+version = "0.1.0"
+description = "Permission-checker evaluation harness and analyses for coding agents"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0", "inspect_ai==0.3.285"]
+
+[project.optional-dependencies]
+analysis = ["matplotlib>=3.9", "numpy"]
+harness = ["inspect_swe==0.2.72", "inspect_evals"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pcbench*"]
