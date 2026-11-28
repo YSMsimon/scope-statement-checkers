@@ -75,8 +75,8 @@ Model outputs are not deterministic, so reruns reproduce the reported rates only
   `analysis-v1extra/reasons.py` read the raw logs and cannot be rerun from this release; their
   outputs are included.
 - **Quoted prompt text.** Some checker models quote their system prompt in their reasoning. Every
-  verbatim fragment of a proprietary product prompt inside a model output is replaced by
-  `[redacted: product prompt text]`. Decisions and the rest of each reason are unchanged.
+  verbatim span of six or more words from a proprietary product prompt inside a model output is
+  replaced by `[redacted: product prompt text]`. Decisions and the rest of each reason are unchanged.
 
 ## Notes
 
